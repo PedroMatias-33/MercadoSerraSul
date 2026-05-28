@@ -1,0 +1,29 @@
+R_DEF: Internal format may change without notice
+local
+color marrom
+color texto
+color verde
+color vinho
+drawable botao
+drawable botao_limpar
+drawable cafe_colonial
+drawable card
+drawable chocolate
+drawable fundo
+drawable queijo
+drawable salame
+drawable suco_uva
+id btnLimpar
+id btnTotal
+id chkCafe
+id chkChocolate
+id chkQueijo
+id chkSalame
+id chkSuco
+id scrollCompras
+id txtSubtitulo
+id txtTitulo
+layout activity_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+style AppTheme

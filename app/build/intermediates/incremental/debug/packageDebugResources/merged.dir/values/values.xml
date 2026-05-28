@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="marrom">#6D4C41</color>
+    <color name="texto">#263238</color>
+    <color name="verde">#2E7D32</color>
+    <color name="vinho">#7B1E3A</color>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:statusBarColor">#FFF8E1</item>
+        <item name="android:navigationBarColor">#FFF8E1</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>

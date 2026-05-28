@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/fundo"
+    android:padding="18dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Mercado Serra Sul"
+        android:textAlignment="center"
+        android:textColor="@color/texto"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="18dp" />
+
+    <TextView
+        android:id="@+id/txtSubtitulo"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Escolha os produtos coloniais"
+        android:textAlignment="center"
+        android:textColor="#607D8B"
+        android:textSize="15sp"
+        app:layout_constraintTop_toBottomOf="@id/txtTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <ScrollView
+        android:id="@+id/scrollCompras"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/txtSubtitulo"
+        app:layout_constraintBottom_toTopOf="@id/btnTotal"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="14dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="155dp"
+                android:src="@drawable/cafe_colonial"
+                android:scaleType="centerCrop"
+                android:contentDescription="Produtos coloniais" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Lista de compras"
+                android:textColor="@color/vinho"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp"
+                android:layout_marginBottom="8dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/card"
+                android:padding="12dp">
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="95dp"
+                    android:src="@drawable/suco_uva"
+                    android:scaleType="centerCrop"
+                    android:contentDescription="Suco de uva" />
+                <CheckBox
+                    android:id="@+id/chkSuco"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Suco de Uva - R$ 12,50"
+                    android:textSize="16sp"
+                    android:textColor="@color/texto" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="95dp"
+                    android:src="@drawable/queijo"
+                    android:scaleType="centerCrop"
+                    android:layout_marginTop="8dp"
+                    android:contentDescription="Queijo colonial" />
+                <CheckBox
+                    android:id="@+id/chkQueijo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Queijo Colonial - R$ 18,90"
+                    android:textSize="16sp"
+                    android:textColor="@color/texto" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="95dp"
+                    android:src="@drawable/salame"
+                    android:scaleType="centerCrop"
+                    android:layout_marginTop="8dp"
+                    android:contentDescription="Salame colonial" />
+                <CheckBox
+                    android:id="@+id/chkSalame"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Salame Colonial - R$ 22,00"
+                    android:textSize="16sp"
+                    android:textColor="@color/texto" />
+
+                <ImageView
+                    android:layout_width="match_parent"
+                    android:layout_height="95dp"
+                    android:src="@drawable/chocolate"
+                    android:scaleType="centerCrop"
+                    android:layout_marginTop="8dp"
+                    android:contentDescription="Chocolate artesanal" />
+                <CheckBox
+                    android:id="@+id/chkChocolate"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Chocolate Artesanal - R$ 14,50"
+                    android:textSize="16sp"
+                    android:textColor="@color/texto" />
+
+                <CheckBox
+                    android:id="@+id/chkCafe"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Café Colonial - R$ 28,00"
+                    android:textSize="16sp"
+                    android:textColor="@color/texto" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btnTotal"
+        android:layout_width="0dp"
+        android:layout_height="52dp"
+        android:text="Calcular Total"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:background="@drawable/botao"
+        app:layout_constraintBottom_toTopOf="@id/btnLimpar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="10dp" />
+
+    <Button
+        android:id="@+id/btnLimpar"
+        android:layout_width="0dp"
+        android:layout_height="48dp"
+        android:text="Limpar seleção"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:background="@drawable/botao_limpar"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

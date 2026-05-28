@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/drawable_salame.png.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/drawable/salame.png"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/drawable_card.xml.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/drawable/card.xml"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/layout_activity_main.xml.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/drawable_chocolate.png.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/drawable/chocolate.png"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/drawable_fundo.xml.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/drawable/fundo.xml"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/drawable_suco_uva.png.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/drawable/suco_uva.png"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/drawable_cafe_colonial.png.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/drawable/cafe_colonial.png"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/drawable_botao_limpar.xml.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/drawable/botao_limpar.xml"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/drawable_botao.xml.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/drawable/botao.xml"
+    },
+    {
+        "merged": "com.example.mercadoserrasul.app-debug-10:/drawable_queijo.png.flat",
+        "source": "com.example.mercadoserrasul.app-main-12:/drawable/queijo.png"
+    }
+]
